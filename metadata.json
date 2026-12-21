@@ -1,0 +1,6 @@
+{
+  "name": "FSM br",
+  "description": "FSM br — Simulador 3D super-realista de futebol brasileiro com todos os 27 campeonatos estaduais, clubes licenciados e todas as divisões nacionais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
